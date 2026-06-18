@@ -24,7 +24,7 @@ The project sits close to the kind of work I want to do more of:
 
 I currently work in strategy and partnerships, supporting go-to-market initiatives, business research, institutional outreach, digital marketing, product coordination, business proposals, and leadership-facing market analysis.
 
-Earlier, at Tata Capital, I managed an emerging corporates portfolio of around INR 570 Cr, worked on structured lending, credit and commercial analysis, CXO-level stakeholder engagement, market intelligence, and business development. This gave me a close view of how finance, customer needs, risk, and growth strategy come together in the real world.
+Earlier, at Tata Capital, I managed an emerging corporates portfolio of around INR 620 Cr, worked on structured lending, credit and commercial analysis, CXO-level stakeholder engagement, market intelligence, and business development. This gave me a close view of how finance, customer needs, risk, and growth strategy come together in the real world.
 
 Before that, I worked across operations, compliance, client servicing, and supply chain roles, which helped me build a practical execution mindset.
 
@@ -93,10 +93,10 @@ Supporting business research, go-to-market planning, institutional outreach, dig
 
 ## Tools And Skills I Use
 
+- Python for finance and analysis
 - Market research and business analysis
 - Financial modelling and commercial analysis
 - Excel, Power BI, and dashboard-led decision support
-- Python for finance and analysis
 - CRM and workflow tools such as Salesforce
 - Go-to-market planning and stakeholder management
 - Strategic presentations and business storytelling
